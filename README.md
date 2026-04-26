@@ -1,16 +1,13 @@
-## Hi there 👋
-Arquiteto de Sistemas | CEO Veiryx Systems | Especialista em Inteligência Forense e M&A
-<!--
-**rsantostech/rsantostech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, sou Ricardo Santos!
 
-Here are some ideas to get you started:
+### Arquiteto de BI & Governança de Dados | CEO Veiryx Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Especialista em transformar dados complexos em ativos estratégicos para tomada de decisão executiva. Atualmente liderando a arquitetura de dados na **Diretoria de Operações Viárias do DER-SP**.
+
+- 🏗️ **Arquitetura:** Especialista em Modelagem Medallion (Bronze/Silver/Gold) e Star Schema.
+- 🔐 **Governança:** Foco em Soberania de Código, Blindagem Técnica e Jurídica.
+- 🛠️ **Stack:** Azure SQL, Power BI, Power Automate, Python, Node.js e PostgreSQL.
+- 📈 **Projetos Atuais:** Gestão do ecossistema SNDD/SAÚDE e expansão da Veiryx Systems.
+
+---
+[LinkedIn](www.linkedin.com/in/rrsantostech) | [Site Veiryx](http://www.veiryx.com.br)
