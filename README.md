@@ -7,20 +7,20 @@ Especialista em transformar dados complexos em ativos estratégicos para tomada 
 ---
 
 ### 🛠️ Expertise & Stack Técnica
-Minha atuação foca na construção de ecossistemas de dados robustos, escaláveis e seguros, utilizando a metodologia **Medallion Architecture**.
+Minha atuação foca na construção de infraestruturas de dados robustas, escaláveis e soberanas, utilizando a metodologia **Medallion Architecture**.
 
-- 🏗️ **Arquitetura de Dados:** Modelagem Dimensional (Star Schema), Camadas Bronze, Silver e Gold em **SQL Azure**.
-- 🔐 **Governança & Soberania:** Blindagem técnica e jurídica de dados, com foco em soberania de código via GitHub.
-- ⚙️ **Automação & ETL:** Orquestração de fluxos com **Power Automate** e processamento via **Python**.
-- 📊 **Visualização:** Dashboards executivos de alta performance em **Power BI**.
-- 💻 **Dev & Cloud:** Experiência com **Node.js**, **PostgreSQL** e infraestrutura em nuvem (**Vultr/Azure**).
+- 🏗️ **Arquitetura de Dados:** Especialista em Modelagem Dimensional (Star Schema) e implementação de camadas Bronze, Silver e Gold em **SQL Azure**.
+- 🔐 **Governança & Soberania:** Blindagem técnica e jurídica de dados, garantindo a soberania de código e conformidade em ambientes críticos.
+- ⚖️ **Inteligência Forense & M&A:** Análise de dados aplicada a auditorias, fusões e aquisições com foco em mitigação de riscos.
+- ⚙️ **Automação & ETL:** Orquestração de fluxos complexos com **Power Automate** e processamento via **Python**.
+- 📊 **Visualização:** Desenvolvimento de dashboards de alta performance em **Power BI** para nível diretivo.
 
 ---
 
-### 📈 Projetos em Destaque
-- **SNDD/SAÚDE (DER-SP):** Reestruturação da Fábrica de Dados da Diretoria de Operações Viárias.
-- **Veiryx Systems:** Consultoria especializada em Inteligência Forense, M&A e Estratégia de Dados.
-- **PTOE/EDUC-DE:** Painéis táticos e executivos para gestão de segurança viária.
+### 📈 Cases de Sucesso & Projetos
+- **Projeto SNDD/SAÚDE (DER-SP):** Atuei como Arquiteto líder na reestruturação da Fábrica de Dados da Diretoria de Operações Viárias, implementando governança e soberania de código.
+- **Veiryx Systems:** Liderança da consultoria focada em Inteligência Forense e Arquitetura de Dados de alta complexidade.
+- **Ecossistema Tático:** Desenvolvimento de painéis executivos para gestão de segurança viária e logística operacional.
 
 ---
 
